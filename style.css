@@ -1,0 +1,124 @@
+/* Tổng thể trang */
+body {
+    font-family: sans-serif;
+    background-color: #fff;
+    margin: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #FFFFE0; /* Màu nền vàng nhạt */
+    border: 1px solid #ccc;
+}
+
+/* Phần đầu trang */
+header {
+    background-color: #FFFF00; /* Màu nền vàng */
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Bố cục chính với 3 cột */
+.main-content {
+    display: flex; /* <-- Dòng quan trọng nhất để kích hoạt Flexbox */
+    padding: 15px;
+    gap: 20px;     /* Tùy chọn: Tạo khoảng cách 20px giữa các cột */
+}
+
+/* Cột Menu bên trái */
+.menu {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.menu h2 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+/* 1. Định dạng cho cả danh sách (ul) */
+.menu ul {
+    list-style-type: none; /* Xóa dấu chấm đầu dòng */
+    padding: 0;            /* Xóa khoảng đệm bên trái */
+}
+
+/* 2. Định dạng cho từng mục (li) */
+.menu ul li {
+    margin-bottom: 10px; /* Tạo khoảng cách giữa các mục menu */
+}
+
+/* 3. Định dạng cho đường link (a) để tạo gạch chân */
+.menu ul li a {
+    text-decoration: none;         /* Xóa gạch chân mặc định của link */
+    color: #0000EE;                /* Đặt màu chữ cho link */
+    border-bottom: 1px solid #ccc; /* Thêm gạch ngang (dài bằng chữ) */
+    padding-bottom: 2px;           /* Khoảng cách nhỏ giữa chữ và gạch ngang */
+}
+
+
+/* Cột nội dung chính */
+.posts {
+    flex: 3;
+    border-left: 2px solid #48ff00; /* <-- THÊM ĐƯỜNG KẺ TRÁI */
+    padding-left: 20px;        /* <-- THÊM ĐỆM TRÁI ĐỂ CHỮ KHÔNG DÍNH VÀO KẺ */
+}
+.posts article {
+    margin-bottom: 25px;
+}
+
+.posts h3 {
+    margin: 0 0 5px 0;
+    font-size: 20px;
+}
+
+.posts .date {
+    font-size: 12px;
+    color: #555;
+    margin: 0 0 10px 0;
+}
+
+/* Cột bài đăng gần đây bên phải */
+.last-posts {
+     width: fit-content; 
+    border: 2px dashed #38eb07;
+    padding: 5px;
+    height: fit-content;
+    
+}
+.last-posts h2 {
+    font-size: 16px;
+    margin-top: 0;
+    text-align: right;
+}
+
+.last-posts ul {
+    list-style-type: none; /* <-- XÓA DẤU CHẤM */
+    padding: 0;            /* <-- Xóa khoảng đệm trái mặc định */
+    text-align: right;
+}
+
+.last-posts ul li {
+    margin-bottom: 5px;
+}
+
+.last-posts ul li a {
+     text-decoration: none;         /* Xóa gạch chân mặc định của link */
+    color: #0000EE;                /* Đặt màu chữ cho link */
+    border-bottom: 1px solid #ccc; /* Thêm gạch ngang (dài bằng chữ) */
+    padding-bottom: 2px;   
+}
+
+/* Phần chân trang */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    border-top: 1px solid #ccc;
+}
